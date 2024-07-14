@@ -23,16 +23,26 @@
 
 ## MARK
 - Mark 기준 위 아래는 빈줄
-```swift
 
+**주요 섹션 구분 시(구분선 표시)**
+```swift
 // MARK: - Message
 
 func test() {
 
 }
-
-
 ```
+
+**부 섹션이나 덜 중요한 섹션 구분 시(구분선 없이 표시)**
+```swift
+// MARK: Message
+
+func test() {
+
+}
+```
+
+
 
 ## import
 - 알파벳 순으로 정렬
