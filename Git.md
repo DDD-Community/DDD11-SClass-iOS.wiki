@@ -43,14 +43,26 @@
 ```
 
 ## Pull Request
-### Pull Request 규칙
+### Title 규칙
 - #이슈넘버 - 작업에 대한 설명
 
-### Pull Request 예시
+### Title 예시
 ```
 #12/로그인 화면 UI 작업
 ```
 
+### 작성 규칙
+- Pull Request Template에 맞춰 작성합니다
+
 ## Issue
 
+### Title 규칙
+- [태그] 작업에 대한 설명
 
+### Title 예시
+```
+[Feat] 홈 화면 UI 구현 
+```
+
+### 작성 규칙
+- Issue Template에 맞춰 작성합니다
